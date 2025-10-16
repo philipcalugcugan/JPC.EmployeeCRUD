@@ -1,7 +1,5 @@
 # Employee CRUD Application
 
-A full-stack web application for managing employee records, built with .NET 9 Web API and Angular 20. This project demonstrates Clean Architecture principles with a modern, responsive frontend.
-
 ## Architecture Overview
 
 ```
