@@ -1,0 +1,38 @@
+<div
+  style="
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  "
+>
+  <div style="background: #fff; padding: 1rem; min-width: 320px; border-radius: 6px">
+    <h3>Edit Employee</h3>
+    <form (ngSubmit)="onSubmit()">
+      <div style="margin-bottom: 0.5rem">
+        <label>First Name</label>
+        <input
+          type="text"
+          [ngModel]="model()?.firstName"
+          name="firstName"
+          (ngModelChange)="update('firstName', $event)"
+        />
+      </div>
+      <div style="margin-bottom: 0.5rem">
+        <label>Last Name</label>
+        <input
+          type="text"
+          [ngModel]="model()?.lastName"
+          name="lastName"
+          (ngModelChange)="update('lastName', $event)"
+        />
+      </div>
+      <div style="display: flex; gap: 0.5rem; justify-content: flex-end">
+        <button type="button" (click)="cancel.emit()">Cancel</button>
+        <button type="submit">Save</button>
+      </div>
+    </form>
+  </div>
+</div>

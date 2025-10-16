@@ -1,0 +1,58 @@
+<div>
+  <fieldset style="margin-bottom: 1rem; padding: 0.75rem">
+    <legend>Create Employee</legend>
+    <form (ngSubmit)="create()">
+      <div style="display: flex; gap: 0.5rem; align-items: end; flex-wrap: wrap">
+        <label>
+          <div>First Name</div>
+          <input
+            type="text"
+            [ngModel]="createModel().firstName"
+            name="createFirstName"
+            (ngModelChange)="updateCreate('firstName', $event)"
+          />
+        </label>
+        <label>
+          <div>Last Name</div>
+          <input
+            type="text"
+            [ngModel]="createModel().lastName"
+            name="createLastName"
+            (ngModelChange)="updateCreate('lastName', $event)"
+          />
+        </label>
+        <button type="submit">Add</button>
+      </div>
+    </form>
+  </fieldset>
+
+  <table border="1" cellpadding="8" cellspacing="0" style="width: 100%; border-collapse: collapse">
+    <thead>
+      <tr>
+        <th style="text-align: left">First Name</th>
+        <th style="text-align: left">Last Name</th>
+        <th style="text-align: left; width: 160px">Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (emp of employees(); track emp.id) {
+      <tr>
+        <td>{{ emp.firstName }}</td>
+        <td>{{ emp.lastName }}</td>
+        <td>
+          <button (click)="openEdit(emp)">edit</button>
+          <button (click)="delete(emp)">delete</button>
+        </td>
+      </tr>
+      }
+    </tbody>
+  </table>
+
+  @if (isEditing()) {
+  <app-employee-edit-modal
+    [employee]="editingEmployee()!"
+    (save)="save($event)"
+    (cancel)="closeEdit()"
+  />
+  }
+</div>

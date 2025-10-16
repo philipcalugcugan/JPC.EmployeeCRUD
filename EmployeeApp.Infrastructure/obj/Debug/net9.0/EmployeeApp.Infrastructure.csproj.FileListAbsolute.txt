@@ -1,0 +1,15 @@
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\bin\Debug\net9.0\EmployeeApp.Infrastructure.deps.json
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\bin\Debug\net9.0\EmployeeApp.Infrastructure.dll
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\bin\Debug\net9.0\EmployeeApp.Infrastructure.pdb
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\bin\Debug\net9.0\EmployeeApp.Domain.dll
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\bin\Debug\net9.0\EmployeeApp.Domain.pdb
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\obj\Debug\net9.0\EmployeeApp.Infrastructure.csproj.AssemblyReference.cache
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\obj\Debug\net9.0\EmployeeApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\obj\Debug\net9.0\EmployeeApp.Infrastructure.AssemblyInfoInputs.cache
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\obj\Debug\net9.0\EmployeeApp.Infrastructure.AssemblyInfo.cs
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\obj\Debug\net9.0\EmployeeApp.Infrastructure.csproj.CoreCompileInputs.cache
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\obj\Debug\net9.0\Employee.30060E08.Up2Date
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\obj\Debug\net9.0\EmployeeApp.Infrastructure.dll
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\obj\Debug\net9.0\refint\EmployeeApp.Infrastructure.dll
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\obj\Debug\net9.0\EmployeeApp.Infrastructure.pdb
+C:\JP Dev\JPC.EmployeeCRUD\EmployeeApp.Infrastructure\obj\Debug\net9.0\ref\EmployeeApp.Infrastructure.dll
