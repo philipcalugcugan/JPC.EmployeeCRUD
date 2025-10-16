@@ -4,8 +4,6 @@ A full-stack web application for managing employee records, built with .NET 9 We
 
 ## Architecture Overview
 
-This project follows **Clean Architecture** (also known as Onion Architecture) with clear separation of concerns across four main layers:
-
 ```
 EmployeeApp.sln
 ├── EmployeeApp.API/          # Presentation Layer (Web API)
